@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Pro - Курс английского</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">English Pro</div>
+            <ul class="nav-links">
+                <li><a href="#about">О курсе</a></li>
+                <li><a href="#features">Преимущества</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#cta" class="btn-primary">Начать</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Освойте английский за 12 недель</h1>
+                <p>Интенсивный курс для тех, кто хочет говорить свободно и уверенно</p>
+                <button class="btn-large" onclick="scrollToSection('about')">Подробнее</button>
+            </div>
+            <div class="hero-image">
+                <div class="illustration">📚</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О курсе -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Что входит в курс?</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3>45+ часов контента</h3>
+                    <p>Видеоуроки, практики и домашние задания</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👨‍🏫</div>
+                    <h3>Опытные преподаватели</h3>
+                    <p>Носители языка с 10+ годами опыта</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>Живое общение</h3>
+                    <p>2 пары в неделю с преподавателем</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>Прогресс в реальном времени</h3>
+                    <p>Отслеживание и аналитика ваших успехов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2>Почему выбирают нас?</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-number">1</div>
+                    <h3>Персональный подход</h3>
+                    <p>Каждый студент получает индивидуальный план обучения в зависимости от уровня и целей</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">2</div>
+                    <h3>Гибкий график</h3>
+                    <p>Учитесь в удобное время. Занятия доступны 24/7 на платформе</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">3</div>
+                    <h3>Сертификат</h3>
+                    <p>После завершения получите международный сертификат</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">4</div>
+                    <h3>Доступная цена</h3>
+                    <p>Лучшее соотношение цены и качества на рынке</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2>Что говорят студенты</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"За три месяца прошла от нулевого уровня до Upper-Intermediate. Преподаватели супер внимательные, объясняют простым языком. Очень доволена!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">👩‍💼</div>
+                        <div class="reviewer-info">
+                            <h4>Мария К.</h4>
+                            <p>Маркетолог</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Финально смог помочь своему сыну с английским. Курс структурирован идеально. Рекомендую всем родителям!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">👨‍💻</div>
+                        <div class="reviewer-info">
+                            <h4>Александр П.</h4>
+                            <p>IT-специалист</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Заговорил по-английски буквально за пару месяцев. Живые занятия очень помогают. Спасибо преподавателям!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">👨‍🎓</div>
+                        <div class="reviewer-info">
+                            <h4>Дмитрий И.</h4>
+                            <p>Студент</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <h2>Готовы начать?</h2>
+            <p>Первое занятие бесплатно. Никаких скрытых платежей.</p>
+            <button class="btn-large-white" onclick="openModal()">Зарегистрироваться</button>
+        </div>
+    </section>
+
+    <!-- Модальное окно регистрации -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Регистрация на курс</h2>
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="level">Уровень английского</label>
+                    <select id="level" name="level" required>
+                        <option value="">Выберите уровень</option>
+                        <option value="beginner">Beginner (с нуля)</option>
+                        <option value="elementary">Elementary</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 English Pro. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Функция для прокрутки к секции
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Функция для открытия модального окна
+        function openModal() {
+            document.getElementById('registerModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Функция для закрытия модального окна
+        function closeModal() {
+            document.getElementById('registerModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Закрытие модального окна при клике вне его
+        window.onclick = function(event) {
+            const modal = document.getElementById('registerModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        // Обработка отправки формы
+        document.querySelector('.register-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            alert(`Спасибо, ${name}! Ваша регистрация принята. Скоро мы свяжемся с вами!`);
+            this.reset();
+            closeModal();
+        });
+    </script>
+</body>
+</html>

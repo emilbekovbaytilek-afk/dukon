@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Бал татым - традиционная кыргызская выпечка и кейтеринг. Заказывайте борсок, пироги, напитки и другие вкусности.">
+    <meta name="keywords" content="борсок, выпечка, кейтеринг, Кыргызстан, традиционная еда">
+    <meta name="author" content="Бал татым">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#15607a">
+    <meta property="og:title" content="Бал татым - Традиционная кыргызская выпечка">
+    <meta property="og:description" content="Свежая выпечка и кейтеринг. Заказывайте борсок, пироги и другие традиционные блюда.">
+    <meta property="og:image" content="./WhatsApp Image 2026-04-20 at 11.32.17.jpeg">
+    <meta property="og:url" content="https://bal-tatym.kg">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://bal-tatym.kg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍰</text></svg>">
+    <title>Продуктовый магазин</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Бал татым",
+      "description": "Традиционная кыргызская выпечка и кейтеринг",
+      "url": "https://bal-tatym.kg",
+      "telephone": "+996771361427",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KG"
+      },
+      "openingHours": "Mo-Su 09:00-21:00",
+      "priceRange": "$$",
+      "servesCuisine": "Кыргызская кухня"
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">Бал татым</h1>
+        <nav role="navigation" aria-label="Основная навигация">
+            <a href="#" aria-label="Перейти к главной секции">главное</a>
+            <a href="about.html" aria-label="Перейти на страницу о нас">о нас</a>
+            <a href="prices.html" aria-label="Перейти на страницу цен">цены</a>
+            <a href="portfolio.html" aria-label="Перейти на страницу портфолио">портфолио</a>
+            <a href="offers.html" aria-label="Перейти на спецпредложения">спецпредложения</a>
+            <a href="contacts.html" aria-label="Перейти на страницу контактов">контакты</a>
+            <a href="#order-info" aria-label="Перейти к информации о заказе">как заказать</a>
+        </nav>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank" aria-label="Связаться через WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank" aria-label="Перейти в Instagram"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="cart-icon" onclick="showCart()" aria-label="Открыть корзину" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showCart(); }">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count" aria-label="Количество товаров в корзине">0</span>
+        </div>
+    </div>
+
+    <main id="main-content">
+      <section class="product-grid">
+        <div class="card" style="background-color: dimgray;">
+            <img class="gf" src="https://media.ovkuse.ru/images/recipes/644c7fe1-a02f-4363-baea-f95de712f2fc/644c7fe1-a02f-4363-baea-f95de712f2fc_420_420.webp" alt="Шоколадный торт" loading="lazy">
+            <h3 class="h3">Борсок</h3>
+            <p class="p">вкусный борсок</p>
+            <button class="ku add-to-cart" data-name="Борсок" data-price="450" aria-label="Добавить борсок в корзину">Добавить в корзину</button>
+        </div>
+
+        <div class="card2">
+      <img class="na" src="https://www.kartinki24.ru/uploads/gallery/main/514/kartinki24_ru_beverages_14.jpg" alt="Холодные напитки" loading="lazy">
+      <h3 class="sa">напитки</h3>
+      <p class="as">наши холодные напитки</p>
+      <button class="kno add-to-cart" data-name="Напитки" data-price="80" aria-label="Добавить напитки в корзину">Добавить в корзину</button>
+        </div>
+
+        <div class="card3">
+    <img class="vc" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVNqPgN-MgnLAJBLPkBwndcn_TL43fsXQ_DA&s" alt="Клубничный пирог" loading="lazy">
+    <h3 class="zq">клубничный пирог</h3>
+    <p class="fd">вкусный со вкусом клубники</p>
+    <button class="se add-to-cart" data-name="Клубничный пирог" data-price="350" aria-label="Добавить клубничный пирог в корзину">Добавить в корзину</button>
+        </div>
+
+        <div class="card4">
+       <img class="xn" src="https://art-lunch.ru/wp-content/uploads/2013/12/Chocolate_muffins_01.jpg" alt="Шоколадное пироженное" loading="lazy">
+       <h3 class="so">шоколадный пироженный</h3>
+       <p class="qt">пироженное со вкусом шоколад</p>
+       <button class="cup add-to-cart" data-name="Шоколадный пироженный" data-price="250" aria-label="Добавить шоколадное пироженное в корзину">Добавить в корзину</button>
+        </div>
+
+      
+
+
+
+
+      </section>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./WhatsApp Image 2026-04-20 at 11.32.17.jpeg" alt="Борсок - традиционная кыргызская выпечка" loading="lazy"></div>
+      <div class="swiper-slide"><img src="./WhatsApp Image 2026-04-22 at 18.26.04.jpeg" alt="Свежие пироги и десерты" loading="lazy"></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- Корзина -->
+  <div id="cart-modal" class="cart-modal" role="dialog" aria-labelledby="cart-title" aria-hidden="true" tabindex="-1">
+    <div class="cart-content">
+      <span class="cart-close" onclick="hideCart()" aria-label="Закрыть корзину" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); hideCart(); }">&times;</span>
+      <h2 id="cart-title">Ваша корзина</h2>
+      <div id="cart-items" role="list" aria-label="Содержимое корзины"></div>
+      <div class="cart-total">
+        <strong>Итого: <span id="cart-total" aria-label="Общая сумма">0</span> сом</strong>
+      </div>
+      <button class="order-btn" onclick="placeOrder()" aria-label="Оформить заказ через WhatsApp">Заказать</button>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  </script>
+
+
+  <section style="background: rgba(255,255,255,0.9); padding: 30px; margin: 30px 0; border-radius: 10px; text-align: center;">
+    <h2 style="color: #15607a; margin-bottom: 20px;">Свяжитесь с нами</h2>
+    <p style="font-size: 18px; margin-bottom: 15px;">Готовим с любовью для ваших особых моментов</p>
+    <p style="margin-bottom: 10px;"><strong>Телефон:</strong> +996 771 361 427</p>
+    <p style="margin-bottom: 20px;"><strong>Instagram:</strong> @povar_akgul</p>
+    <a href="https://wa.me/771361427?text=Привет!%20Хочу%20узнать%20о%20ваших%20услугах"
+       style="background: #25D366; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold;"
+       aria-label="Написать в WhatsApp для заказа">
+       Написать в WhatsApp
+    </a>
+  </section>
+
+  <section style="background: rgba(255,255,255,0.9); padding: 30px; margin: 30px 0; border-radius: 10px;" aria-labelledby="advantages-heading">
+    <div style="max-width: 1000px; margin: 0 auto;">
+      <h3 id="advantages-heading" style="color: #15607a; margin-bottom: 30px; text-align: center;">Почему выбирают нас</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+        <div style="text-align: center; padding: 20px; background: rgba(248,248,248,0.8); border-radius: 8px;">
+          <i class="fas fa-leaf" style="font-size: 40px; color: #28a745; margin-bottom: 15px;"></i>
+          <h4 style="color: #333; margin-bottom: 10px;">Свежие ингредиенты</h4>
+          <p style="color: #666; font-size: 14px;">Используем только натуральные и свежие продукты без консервантов</p>
+        </div>
+        <div style="text-align: center; padding: 20px; background: rgba(248,248,248,0.8); border-radius: 8px;">
+          <i class="fas fa-truck" style="font-size: 40px; color: #15607a; margin-bottom: 15px;"></i>
+          <h4 style="color: #333; margin-bottom: 10px;">Быстрая доставка</h4>
+          <p style="color: #666; font-size: 14px;">Доставляем заказы в течение 30-60 минут по городу</p>
+        </div>
+        <div style="text-align: center; padding: 20px; background: rgba(248,248,248,0.8); border-radius: 8px;">
+          <i class="fas fa-utensils" style="font-size: 40px; color: #dc3545; margin-bottom: 15px;"></i>
+          <h4 style="color: #333; margin-bottom: 10px;">Традиционные рецепты</h4>
+          <p style="color: #666; font-size: 14px;">Сохраняем аутентичные кыргызские традиции выпечки</p>
+        </div>
+        <div style="text-align: center; padding: 20px; background: rgba(248,248,248,0.8); border-radius: 8px;">
+          <i class="fas fa-heart" style="font-size: 40px; color: #e83e8c; margin-bottom: 15px;"></i>
+          <h4 style="color: #333; margin-bottom: 10px;">С любовью к вам</h4>
+          <p style="color: #666; font-size: 14px;">Каждое изделие готовим с душой и заботой о клиентах</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: rgba(248,248,248,0.9); padding: 25px; margin: 25px 0; border-radius: 8px;" aria-labelledby="reviews-heading">
+    <div style="max-width: 800px; margin: 0 auto;">
+      <h3 id="reviews-heading" style="color: #15607a; margin-bottom: 20px; text-align: center;">Отзывы клиентов</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+        <div style="background: white; padding: 15px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+          <img src="https://via.placeholder.com/60x60/15607a/ffffff?text=А" alt="Фото Айгуль" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 15px; float: left;">
+          <p style="margin: 0 0 10px 0; font-style: italic; font-size: 14px;">"Отличная выпечка! Заказывали торт на день рождения, все были в восторге. Доставили вовремя."</p>
+          <p style="margin: 0; font-weight: bold; color: #666; font-size: 13px;">- Айгуль, Бишкек</p>
+        </div>
+        <div style="background: white; padding: 15px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+          <img src="https://via.placeholder.com/60x60/15607a/ffffff?text=Б" alt="Фото Бакыт" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 15px; float: left;">
+          <p style="margin: 0 0 10px 0; font-style: italic; font-size: 14px;">"Борсок получился очень вкусным, традиционный рецепт. Обязательно закажу еще!"</p>
+          <p style="margin: 0; font-weight: bold; color: #666; font-size: 13px;">- Бакыт, Ош</p>
+        </div>
+        <div style="background: white; padding: 15px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+          <img src="https://via.placeholder.com/60x60/15607a/ffffff?text=Г" alt="Фото Гульнара" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 15px; float: left;">
+          <p style="margin: 0 0 10px 0; font-style: italic; font-size: 14px;">"Доставили быстро, все свежее и красиво оформленное. Спасибо за отличный сервис!"</p>
+          <p style="margin: 0; font-weight: bold; color: #666; font-size: 13px;">- Гульнара, Джалал-Абад</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align: center; margin: 30px 0;">
+    <button onclick="showCart()" style="background: #15607a; color: white; padding: 15px 30px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
+      Посмотреть корзину (<span id="cart-count-main">0</span>)
+    </button>
+  </div>
+
+  <section id="order-info" style="background: rgba(255,255,255,0.95); padding: 25px; margin: 25px 0; border-radius: 8px;" aria-labelledby="order-heading">
+    <div style="max-width: 800px; margin: 0 auto;">
+      <h3 id="order-heading" style="color: #15607a; margin-bottom: 15px; text-align: center;">Информация для заказов</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: left;">
+        <div>
+          <h4 style="color: #333; margin-bottom: 8px;">Доставка</h4>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Бесплатная доставка при заказе от 1000 сом</p>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">В пределах города - 150 сом</p>
+        </div>
+        <div>
+          <h4 style="color: #333; margin-bottom: 8px;">Оплата</h4>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Наличными при получении</p>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Переводом на карту</p>
+        </div>
+        <div>
+          <h4 style="color: #333; margin-bottom: 8px;">Время работы</h4>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Пн-Вс: 9:00 - 21:00</p>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Заказы принимаем круглосуточно</p>
+        </div>
+        <div>
+          <h4 style="color: #333; margin-bottom: 8px;">Условия</h4>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Минимальный заказ - 300 сом</p>
+          <p style="margin: 5px 0; font-size: 16px; color: #333;">Предварительный заказ за 2 часа</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: rgba(240,248,255,0.9); padding: 25px; margin: 25px 0; border-radius: 8px;" aria-labelledby="faq-heading">
+    <div style="max-width: 800px; margin: 0 auto;">
+      <h3 id="faq-heading" style="color: #15607a; margin-bottom: 20px; text-align: center;">Часто задаваемые вопросы</h3>
+      <div style="text-align: left;">
+        <div style="margin-bottom: 15px;">
+          <p style="margin: 5px 0; font-weight: bold; color: #333;">Как долго готовится заказ?</p>
+          <p style="margin: 5px 0; font-size: 14px; color: #666;">Выпечка готовится 2-3 часа. Крупные заказы - за 24 часа.</p>
+        </div>
+        <div style="margin-bottom: 15px;">
+          <p style="margin: 5px 0; font-weight: bold; color: #333;">Можно ли изменить рецепт?</p>
+          <p style="margin: 5px 0; font-size: 14px; color: #666;">Да, мы можем адаптировать рецепты под ваши предпочтения.</p>
+        </div>
+        <div style="margin-bottom: 15px;">
+          <p style="margin: 5px 0; font-weight: bold; color: #333;">Работаете ли вы с оптом?</p>
+          <p style="margin: 5px 0; font-size: 14px; color: #666;">Да, предоставляем скидки при оптовых заказах.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: rgba(255,248,220,0.9); padding: 20px; margin: 20px 0; border-radius: 8px; text-align: center; border-left: 4px solid #15607a;">
+    <p style="margin: 0; font-size: 16px; color: #333;">
+      <strong>Гарантия свежести:</strong> Все изделия готовятся в день заказа из свежих натуральных ингредиентов
+    </p>
+  </section>
+
+  </main>
+
+  <footer style="text-align: center; padding: 20px; background: rgba(0,0,0,0.7); color: white; margin-top: 50px;" role="contentinfo">
+    <p>&copy; 2026 Бал татым. Все права защищены.</p>
+    <p>Свяжитесь с нами: <a href="https://wa.me/771361427" style="color: #25D366;" aria-label="Связаться через WhatsApp">WhatsApp</a> |
+       <a href="https://www.instagram.com/povar_akgul" style="color: #E4405F;" aria-label="Перейти в Instagram">Instagram</a></p>
+    <p style="margin-top: 15px; font-size: 14px; color: #ccc;">
+        Заказы принимаются ежедневно с 9:00 до 21:00<br>
+        Доставка по Кара кулю и пригороду
+    </p>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+.bayti{
+    background-color: #333;
+    width: 200px;
+    height: 500px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+
+.cicle{
+    width: 60px;
+    height: 60px;
+   background-color: #111;
+   border-radius: 50%;
+   transition: 0.3s;
+}

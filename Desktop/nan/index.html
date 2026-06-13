@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Academy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1 class="qt">Pulse Academy</h1>
+        <a href="./index.html">главная</a>
+        <a href="./programmy.html">программы</a>
+        <a href="./ceny.html">цены</a>
+        <a href="./trenery.html">тренеры</a>
+        <button class="btn">записаться</button>
+    </header>
+
+    <div class="button">
+        <h1 class="bi">преодолей себя</h1>
+        <h3 class="v">персональные тренировки в центре города от 1500р</h3>
+        <h3 class="s">наши спортивные спорты</h3>
+        <h3 class="q">тренировки для начинающих и силовые занятия</h3>
+        <h3 class="b">индивидуальные программы питания</h3>
+        <button class="vis">начать бесплатно</button>
+    </div>
+
+    <div class="card">
+        <div class="info-card">
+            <h2>быстрые результаты</h2>
+            <p>эффективные тренировки без лишней рекламы и ярких фотосессий.</p>
+        </div>
+        <div class="info-card">
+            <h2>наши тренажеры</h2>
+            <p>компактное оборудование в клубе, только для занятий и без постороннего внимания.</p>
+        </div>
+        <div class="info-card">
+            <h2>наши тренеры</h2>
+            <p>профессиональный подход и аккуратная работа с каждым клиентом.</p>
+        </div>
+        <button class="sas">посмотреть</button>
+    </div>
+
+    <div class="preview-panel" id="previewPanel" aria-hidden="true">
+        <div class="preview-card">
+            <h2>Что посмотреть</h2>
+            <p>Программа подготовлена так, чтобы вы могли оценить тренировки без лишнего шума.</p>
+            <div class="preview-grid">
+                <div class="preview-item">
+                    <h3>Без стресса</h3>
+                    <p>Никаких громких обещаний — просто плотный план и результат.</p>
+                </div>
+                <div class="preview-item">
+                    <h3>Для любого уровня</h3>
+                    <p>Новичкам и тем, кто давно не тренировался, тоже можно начать спокойно.</p>
+                </div>
+                <div class="preview-item">
+                    <h3>Легкий старт</h3>
+                    <p>Переходит к делу сразу: без рекламы, без лишнего оформления.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="signup-modal" id="signupModal" aria-hidden="true">
+        <div class="signup-card">
+            <button type="button" class="signup-close" aria-label="Закрыть">×</button>
+            <h2>Записаться</h2>
+            <p>Оставь имя и телефон, мы быстро ответим и подтвердим время.</p>
+            <form id="signupForm">
+                <label>Имя
+                    <input type="text" name="name" required placeholder="Алексей">
+                </label>
+                <label>Телефон
+                    <input type="tel" name="phone" required placeholder="+7 999 123 45 67">
+                </label>
+                <button type="submit">Отправить</button>
+                <div class="signup-result" id="signupResult"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./signup.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Узнайте больше о Бал татым - опытном поваре Акгул и наших услугах по приготовлению традиционных блюд.">
+    <meta name="keywords" content="Акгул, повар, кейтеринг, традиционная кухня, Кыргызстан">
+    <title>О нас - Бал татым</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">бал татым</h1>
+        <a href="index.html">главное</a>
+        <a href="about.html">о нас</a>
+        <a href="prices.html">цены</a>
+        <a href="portfolio.html">портфолио</a>
+        <a href="offers.html">спецпредложения</a>
+        <a href="contacts.html">контакты</a>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        
+        <button id="lang-toggle" data-key="toggleText">Русский</button>
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+
+    <div class="about-content">
+        <h2 data-key="aboutTitle">О нас</h2>
+        <p data-key="aboutText1">Куда тосуу, уйлонуу той, кыз узатуу, жээнтек той, шерине откорсонуздор,</p>
+        <p data-key="aboutText2">Салат туру жасайбыз</p>
+        <p data-key="aboutText3">Балык кууруп, голень бышырабыз, мясной нарезка, фруктовый нарезка, сервировка боорсок каттама 7 нан бааарын жасайбыз</p>
+    </div>
+
+    <div class="about-grid">
+        <div class="card5">
+            <h3 class="sv">Акгул</h3>
+            <img class="ag" src="./WhatsApp Image 2026-04-25 at 11.08.32.jpeg" alt="">
+            <p class="k" data-key="chefDesc">Акгул - опытный повар с многолетним стажем. <br> Она специализируется на приготовлении традиционных <br> блюд и может создать для вас уникальное меню.</p>
+        </div>
+
+        <div class="card6">
+        <img class="clk" src="./WhatsApp Image 2026-04-25 at 11.08.33.jpeg" alt="">
+        <h4 class="br" data-key="card6Text1">Салам <br> мен Акгул жана povar_Akgul <br> кызматта   <br> Жакшылыктардын бардыкына <br> кызматта Заказга таттуурдын бардык туру <br> Ар бир жасаган таттуум суйуу <br> жана тактык менен! </h4>
+        <h4 class="h4" data-key="card6Text2">менин кызматтарым: <br> ~ тойлордун бардыкында <br> дасторкон коркун ачуу <br> ~Мастер-класстарды отуп ,<br> уйротту <br> ~ заказга таттулардын ( <br> выпичка) турлорун жасайм <br> доставка кызматы бар <br> ~ <Ашпозчу < курсунда окутам </h4>
+        <h2 class="u7" data-key="card6Text3">дасторкон корку -татыкту <br>ашпозчуда!</h2>
+        <h3 class="ap" data-key="card6Text4">Эгерде даамдуулукту сезип коргунуз <br> келсе анда тураа таптыныз</h3>
+        <button class="ku" data-key="buttonText" onclick="window.open('https://wa.me/771361427?text=Привет!%20Мен%20жана%20Акгул%20кызматта%20болуп%20жатам.')">записаться</button>
+    </div>
+    </div>
+
+    <!-- Корзина -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="cart-close" onclick="hideCart()">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> сом</strong>
+            </div>
+            <button class="order-btn" onclick="placeOrder()">Заказать</button>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background: rgba(0,0,0,0.7); color: white; margin-top: 50px;">
+        <p>&copy; 2026 Бал татым. Все права защищены.</p>
+        <p>Свяжитесь с нами: <a href="https://wa.me/771361427" style="color: #25D366;">WhatsApp</a> |
+           <a href="https://www.instagram.com/povar_akgul" style="color: #E4405F;">Instagram</a></p>
+        <p style="margin-top: 15px; font-size: 14px; color: #ccc;">
+            Заказы принимаются ежедневно с 9:00 до 21:00<br>
+            Доставка по Бишкеку и пригороду
+        </p>
+    </footer>
+
+    <script>
+        // Языковая поддержка
+        let currentLang = localStorage.getItem('lang') || 'ky';
+        const translations = {
+            ky: {
+                aboutTitle: 'О нас',
+                aboutText1: 'Куда тосуу, уйлонуу той, кыз узатуу, жээнтек той, шерине откорсонуздор,',
+                aboutText2: 'Салат туру жасайбыз',
+                aboutText3: 'Балык кууруп, голень бышырабыз, мясной нарезка, фруктовый нарезка, сервировка боорсок каттама 7 нан бааарын жасайбыз',
+                chefDesc: 'Акгул - опытный повар с многолетним стажем. <br> Она специализируется на приготовлении традиционных <br> блюд и может создать для вас уникальное меню.',
+                card6Text1: 'Салам <br> мен Акгул жана povar_Akgul <br> кызматта   <br> Жакшылыктардын бардыкына <br> кызматта Заказга таттуурдын бардык туру <br> Ар бир жасаган таттуум суйуу <br> жана тактык менен! ',
+                card6Text2: 'менин кызматтарым: <br> ~ тойлордун бардыкында <br> дасторкон коркун ачуу <br> ~Мастер-класстарды отуп ,<br> уйротту <br> ~ заказга таттулардын ( <br> выпичка) турлорун жасайм <br> доставка кызматы бар <br> ~ <Ашпозчу < курсунда окутам ',
+                card6Text3: 'дасторкон корку -татыкту <br>ашпозчуда!',
+                card6Text4: 'Эгерде даамдуулукту сезип коргунуз <br> келсе анда тураа таптыныз',
+                buttonText: 'записаться',
+                toggleText: 'Русский'
+            },
+            ru: {
+                aboutTitle: 'О нас',
+                aboutText1: 'Мы организуем куда тосуу, свадьбы, проводы невесты, юбилеи, шерине откорсонуздор,',
+                aboutText2: 'Мы готовим различные виды салатов',
+                aboutText3: 'Жарим рыбу, варю голень, делаю мясную нарезку, фруктовую нарезку, сервирую боорсок, каттама, лепешки и все остальное',
+                chefDesc: 'Акгул - опытный повар с многолетним стажем. <br> Она специализируется на приготовлении традиционных <br> блюд и может создать для вас уникальное меню.',
+                card6Text1: 'Привет <br> я Акгул и povar_Akgul <br> в вашем распоряжении   <br> Для всех хороших событий <br> в вашем распоряжении Заказ всех видов сладостей <br> Каждый мой сладкий с любовью <br> и точностью! ',
+                card6Text2: 'мои услуги: <br> ~ на всех свадьбах <br> открытие дасторкона <br> ~Провожу мастер-классы ,<br> обучаю <br> ~ делаю на заказ все виды сладостей ( <br> выпечка) <br> есть доставка <br> ~ Обучаю на курсе Повар ',
+                card6Text3: 'дасторкон корку -достойный <br>повар!',
+                card6Text4: 'Если вы хотите почувствовать вкус <br> то вы нашли правильное место',
+                buttonText: 'записаться',
+                toggleText: 'Кыргызский'
+            }
+        };
+
+        function updateLanguage() {
+            document.documentElement.lang = currentLang;
+            const elements = document.querySelectorAll('[data-key]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+        }
+
+        document.getElementById('lang-toggle').addEventListener('click', function() {
+            currentLang = currentLang === 'ky' ? 'ru' : 'ky';
+            localStorage.setItem('lang', currentLang);
+            updateLanguage();
+        });
+
+        // Простая корзина для сайта
+        let cart = [];
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            updateLanguage();
+            loadCart();
+            updateCartDisplay();
+            
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const name = this.getAttribute('data-name');
+                    const price = parseInt(this.getAttribute('data-price')) || 0;
+                    addToCart(name, price);
+                });
+            });
+        });
+        
+        function addToCart(name, price) {
+            let item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity += 1;
+            } else {
+                cart.push({ name: name, price: price, quantity: 1 });
+            }
+            saveCart();
+            updateCartDisplay();
+            showNotification(name + ' добавлен в корзину');
+        }
+        
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        function changeQuantity(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) {
+                removeFromCart(index);
+                return;
+            }
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+        
+        function loadCart() {
+            const savedCart = localStorage.getItem('cart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+            }
+        }
+        
+        function updateCartDisplay() {
+            const cartCount = document.getElementById('cart-count');
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+        }
+        
+        function showCart() {
+            const modal = document.getElementById('cart-modal');
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p>Корзина пуста</p>';
+                cartTotal.textContent = '0';
+            } else {
+                let total = 0;
+                cart.forEach((item, index) => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = 'cart-item';
+                    itemDiv.innerHTML = `
+                        <div class="cart-item-info">
+                            <span class="cart-item-name">${item.name}</span>
+                            <span class="cart-item-price">${item.price} сом × ${item.quantity}</span>
+                        </div>
+                        <div class="cart-item-controls">
+                            <button onclick="changeQuantity(${index}, -1)">-</button>
+                            <span>${item.quantity}</span>
+                            <button onclick="changeQuantity(${index}, 1)">+</button>
+                            <button onclick="removeFromCart(${index})" class="remove-btn">Удалить</button>
+                        </div>
+                    `;
+                    cartItems.appendChild(itemDiv);
+                });
+                cartTotal.textContent = total;
+            }
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function hideCart() {
+            const modal = document.getElementById('cart-modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        window.onclick = function(event) {
+            const modal = document.getElementById('cart-modal');
+            if (event.target === modal) {
+                hideCart();
+            }
+        }
+        
+        function placeOrder() {
+            if (cart.length === 0) {
+                alert('Корзина пуста!');
+                return;
+            }
+            
+            let message = 'Привет! Хочу заказать:\n\n';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                message += `${item.name} - ${item.quantity} шт. (${itemTotal} сом)\n`;
+            });
+            
+            message += `\nИтого: ${total} сом`;
+            const whatsappUrl = `https://wa.me/771361427?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            cart = [];
+            saveCart();
+            updateCartDisplay();
+            hideCart();
+        }
+        
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

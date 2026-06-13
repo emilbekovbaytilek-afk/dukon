@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Программы - Pulse Academy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Pulse Academy</h1>
+        <a href="./index.html">главная</a>
+        <a href="./programmy.html">программы</a>
+        <a href="./ceny.html">цены</a>
+        <a href="./trenery.html">тренеры</a>
+        <button class="btn">записаться</button>
+    </header>
+
+    <div class="signup-modal" id="signupModal" aria-hidden="true">
+        <div class="signup-card">
+            <button type="button" class="signup-close" aria-label="Закрыть">×</button>
+            <h2>Записаться</h2>
+            <p>Оставь имя и телефон, мы быстро ответим и подтвердим время.</p>
+            <form id="signupForm">
+                <label>Имя
+                    <input type="text" name="name" required placeholder="Алексей">
+                </label>
+                <label>Телефон
+                    <input type="tel" name="phone" required placeholder="+7 999 123 45 67">
+                </label>
+                <button type="submit">Отправить</button>
+                <div class="signup-result" id="signupResult"></div>
+            </form>
+        </div>
+    </div>
+
+    <div class="programs-container">
+        <h1>Наши программы тренировок</h1>
+        
+        <div class="program-card">
+            <h2>Силовые тренировки</h2>
+            <p>Программа для развития мышечной массы и силы. Включает работу со штангой, гантелями и тренажерами.</p>
+            <p>Продолжительность: 8 недель</p>
+            <p>Количество занятий: 3 раза в неделю</p>
+            <div class="price">от 1500р/месяц</div>
+        </div>
+
+        <div class="program-card">
+            <h2>Кардио тренировки</h2>
+            <p>Интенсивные кардиотренировки для улучшения выносливости и сжигания калорий.</p>
+            <p>Продолжительность: 4 недели</p>
+            <p>Количество занятий: 4 раза в неделю</p>
+            <div class="price">от 1200р/месяц</div>
+        </div>
+
+        <div class="program-card">
+            <h2>Персональное обучение</h2>
+            <p>Индивидуальная программа, разработанная специально под ваши цели и уровень подготовки.</p>
+            <p>Продолжительность: по договценности</p>
+            <p>Количество занятий: по выбору</p>
+            <div class="price">от 2000р/занятие</div>
+        </div>
+
+        <div class="program-card">
+            <h2>Йога и растяжка</h2>
+            <p>Расслабляющие и восстанавливающие тренировки для гибкости и психического спокойствия.</p>
+            <p>Продолжительность: 6 недель</p>
+            <p>Количество занятий: 2 раза в неделю</p>
+            <div class="price">от 1000р/месяц</div>
+        </div>
+
+        <button class="vis">начать бесплатно</button>
+    </div>
+
+    <script src="./signup.js" defer></script>
+</body>
+</html>

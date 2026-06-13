@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цены - Pulse Academy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Pulse Academy</h1>
+        <a href="./index.html">главная</a>
+        <a href="./programmy.html">программы</a>
+        <a href="./ceny.html">цены</a>
+        <a href="./trenery.html">тренеры</a>
+        <button class="btn">записаться</button>
+    </header>
+
+    <div class="signup-modal" id="signupModal" aria-hidden="true">
+        <div class="signup-card">
+            <button type="button" class="signup-close" aria-label="Закрыть">×</button>
+            <h2>Записаться</h2>
+            <p>Оставь имя и телефон, мы быстро ответим и подтвердим время.</p>
+            <form id="signupForm">
+                <label>Имя
+                    <input type="text" name="name" required placeholder="Алексей">
+                </label>
+                <label>Телефон
+                    <input type="tel" name="phone" required placeholder="+7 999 123 45 67">
+                </label>
+                <button type="submit">Отправить</button>
+                <div class="signup-result" id="signupResult"></div>
+            </form>
+        </div>
+    </div>
+
+    <div class="page-header">
+        <h1>Стоимость тренировок</h1>
+        <p>Прозрачные цены на программы и персональные занятия.</p>
+    </div>
+
+    <div class="prices-container">
+        <div class="price-card">
+            <h2>Базовый</h2>
+            <p>Доступный абонемент для регулярных тренировок.</p>
+            <p>4 занятия в месяц</p>
+            <div class="price">1500₽</div>
+        </div>
+        <div class="price-card">
+            <h2>Стандарт</h2>
+            <p>Оптимальный вариант с дополнительной поддержкой тренера.</p>
+            <p>8 занятий в месяц</p>
+            <div class="price">2800₽</div>
+        </div>
+        <div class="price-card">
+            <h2>Персональный</h2>
+            <p>Индивидуальный график и тренер на каждую тренировку.</p>
+            <p>по 2000₽ за занятие</p>
+            <div class="price">от 2000₽</div>
+        </div>
+        <div class="price-card">
+            <h2>Онлайн поддержка</h2>
+            <p>Консультации по питанию и домашним тренировкам.</p>
+            <p>еженедельные отчеты</p>
+            <div class="price">1000₽ / неделя</div>
+        </div>
+    </div>
+
+    <script src="./signup.js" defer></script>
+</body>
+</html>

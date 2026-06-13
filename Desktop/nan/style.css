@@ -1,0 +1,462 @@
+body{
+    background: url(https://img.freepik.com/free-photo/health-club-without-people-with-exercise-equipment_637285-8446.jpg?semt=ais_hybrid&w=740&q=80) center/cover no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+header{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    align-items: center;
+    padding: 20px 0;
+}
+
+
+a{
+    text-decoration: none;
+    color: black ;
+}
+
+
+.btn{
+    color: black;
+    background-color: yellow;
+    width: 100px;
+    height: 30px;
+}
+
+.bi{
+   font-size: 40px;
+   margin-left: 500px;
+   margin-top:100px ;
+
+}
+
+.btn:hover{
+    background-color: blue;
+}
+
+.vis{
+    background-color: yellow;
+    width: 100px;
+    height: 40px;
+}
+
+.vis:hover{
+    background-color: blue;
+}
+
+.v{
+    color: white;
+}
+.s{
+    color: white;
+}
+.q{
+    color: white;
+}
+.b{
+    color: white;
+}
+
+.bi:hover{
+    color: yellow;
+}
+
+.v:hover{
+    color: yellow;
+}
+.s:hover{
+    color: yellow;
+}
+.q:hover{
+    color: yellow;
+}
+.b:hover{
+    color: yellow;
+}
+
+.j{
+    margin-top: 530px;
+    margin-left: 200px;
+   
+}
+
+.u{
+    width: 300px;
+    margin-top: 50px;
+}
+
+.a{
+    width: 300px;
+    
+}
+
+.j:hover{
+    width: 350px;
+
+}
+.u:hover{
+    width: 350px;
+}
+
+.prices-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.price-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    width: 250px;
+    vertical-align: top;
+}
+
+.price-card h2 {
+    color: #333;
+}
+
+.price-card p {
+    color: #666;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff0;
+    margin-top: 10px;
+}
+
+.programs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.program-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    width: 250px;
+    vertical-align: top;
+}
+
+.program-card h2 {
+    color: #333;
+}
+
+.program-card p {
+    color: #666;
+}
+.a:hover{
+    width: 350px;
+}
+
+.nan:hover{
+    color: yellow;
+    font-size: 20px;
+}
+
+.bab:hover{
+    color: yellow;
+    font-size: 20px;
+}
+
+.me:hover{
+    color: yellow;
+    font-size: 20px;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.sas{
+    background-color: yellow;
+    width: 150px;
+    height: 50px;
+}
+
+.sas:hover{
+    background-color: blue;
+    font-size: 20px;
+}
+
+.preview-panel {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.preview-panel.open {
+    max-height: 600px;
+    opacity: 1;
+}
+
+.preview-card {
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+}
+
+.preview-card h2 {
+    margin: 0 0 12px;
+    font-size: 26px;
+    color: #111;
+}
+
+.preview-card p {
+    margin: 0 0 20px;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+.preview-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.preview-item {
+    flex: 1 1 200px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.preview-item h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+
+   
+
+
+.info-card {
+    display: inline-block;
+    width: 250px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    vertical-align: top;
+}
+
+.info-card h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.info-card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.page-header {
+    max-width: 900px;
+    margin: 60px auto 20px;
+    text-align: center;
+    color: white;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.trainers-container,
+.prices-container {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 20px;
+    text-align: center;
+}
+
+.trainer-card,
+.price-card {
+    display: inline-block;
+    width: 260px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    padding: 22px;
+    margin: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    vertical-align: top;
+}
+
+.trainer-card h2,
+.price-card h2 {
+    color: #2f2f2f;
+    margin: 16px 0 8px;
+}
+
+.signup-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 1000;
+}
+
+.signup-modal.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.signup-card {
+    width: min(380px, 92vw);
+    padding: 24px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+    position: relative;
+}
+
+.signup-card h2 {
+    margin: 0 0 12px;
+    color: #1f1f1f;
+    font-size: 24px;
+}
+
+.signup-card p {
+    margin: 0 0 18px;
+    color: #4b4b4b;
+    line-height: 1.5;
+}
+
+.signup-card label {
+    display: block;
+    margin-bottom: 14px;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.signup-card input {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px 14px;
+    border: 1px solid #cbd5dd;
+    border-radius: 12px;
+    background: #fbfbfb;
+    font-size: 1rem;
+    color: #222;
+}
+
+.signup-card button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 12px;
+    background: #1f1f1f;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.signup-card .signup-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: rgba(0, 0, 0, 0.1);
+    color: #121212;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.signup-result {
+    margin-top: 14px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+
+.trainer-card p,
+.price-card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.trainer-photo {
+    width: 100%;
+    max-width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    margin: 0 auto 18px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #333, #555);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 16px;
+}
+
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #222, #444);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto;
+}
+
+.price {
+    font-size: 24px;
+    color: #ff9800;
+    font-weight: bold;
+    margin: 15px 0 0;
+}
+
+
+
+.qt{
+    color: blue;
+}
+
+
+.qt:hover{
+    color: yellow   ;
+}

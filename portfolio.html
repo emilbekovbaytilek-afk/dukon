@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио работ Акгул - фотографии наших лучших работ и проектов для свадеб, праздников и мероприятий.">
+    <meta name="keywords" content="портфолио, работы, фото, свадьба, кейтеринг, события">
+    <title>Портфолио - Бал татым</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 20px;
+        }
+        
+        .portfolio-item {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+        }
+        
+        .portfolio-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 60px;
+        }
+        
+        .portfolio-content {
+            padding: 15px;
+        }
+        
+        .portfolio-title {
+            font-weight: bold;
+            color: #15607a;
+            margin-bottom: 8px;
+        }
+        
+        .portfolio-desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .portfolio-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        
+        .tag {
+            background: #e8f4f8;
+            color: #15607a;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">бал татым</h1>
+        <a href="index.html">главное</a>
+        <a href="about.html">о нас</a>
+        <a href="prices.html">цены</a>
+        <a href="portfolio.html">портфолио</a>
+        <a href="offers.html">спецпредложения</a>
+        <a href="contacts.html">контакты</a>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+
+    <main>
+        <section style="background: rgba(255,255,255,0.95); padding: 30px; margin: 30px 0; border-radius: 10px; text-align: center;">
+            <h2 style="color: #15607a; margin-bottom: 10px;">Наши Работы</h2>
+            <p style="font-size: 16px; color: #666; margin-bottom: 30px;">Посмотрите примеры наших лучших работ для различных событий и праздников</p>
+        </section>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-image">🍰</div>
+                <div class="portfolio-content">
+                    <div class="portfolio-title">Свадебный торт</div>
+                    <div class="portfolio-desc">Трёхъярусный торт на свадьбу с живыми цветами</div>
+                    <div class="portfolio-tags">
+                        <span class="tag">Свадьба</span>
+                        <span class="tag">Торт</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">🥐</div>
+                <div class="portfolio-content">
+                    <div class="portfolio-title">Борсок на праздник</div>
+                    <div class="portfolio-desc">Традиционные кыргызские лепёшки - борсок для торжества</div>
+                    <div class="portfolio-tags">
+                        <span class="tag">Борсок</span>
+                        <span class="tag">Праздник</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">🎂</div>
+                <div class="portfolio-content">
+                    <div class="portfolio-title">День рождения</div>
+                    <div class="portfolio-desc">Яркий и вкусный торт для дня рождения с декором</div>
+                    <div class="portfolio-tags">
+                        <span class="tag">День рождения</span>
+                        <span class="tag">Сладкое</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">🍪</div>
+                <div class="portfolio-content">
+                    <div class="portfolio-title">Печенье ассорти</div>
+                    <div class="portfolio-desc">Различные виды печенья и пирожных - тематический сет</div>
+                    <div class="portfolio-tags">
+                        <span class="tag">Печенье</span>
+                        <span class="tag">Ассорти</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">🍩</div>
+                <div class="portfolio-content">
+                    <div class="portfolio-title">Пончики на заказ</div>
+                    <div class="portfolio-desc">Свежие пончики с разными глазурями и начинками</div>
+                    <div class="portfolio-tags">
+                        <span class="tag">Пончики</span>
+                        <span class="tag">Выпечка</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">🥳</div>
+                <div class="portfolio-content">
+                    <div class="portfolio-title">Корпоративное событие</div>
+                    <div class="portfolio-desc">Кейтеринг и выпечка для офисного мероприятия</div>
+                    <div class="portfolio-tags">
+                        <span class="tag">Корпоратив</span>
+                        <span class="tag">Кейтеринг</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section style="background: rgba(240,248,255,0.9); padding: 30px; margin: 30px 0; border-radius: 10px; text-align: center;">
+            <h3 style="color: #15607a; margin-bottom: 20px;">Вы хотите заказать похожий проект?</h3>
+            <a href="https://wa.me/771361427?text=Привет!%20Я%20заинтересован%20в%20заказе%20для%20моего%20события" 
+               style="background: #25D366; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;">
+               Написать в WhatsApp
+            </a>
+        </section>
+    </main>
+
+    <!-- Корзина -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="cart-close" onclick="hideCart()">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> сом</strong>
+            </div>
+            <button class="order-btn" onclick="placeOrder()">Заказать</button>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background: rgba(0,0,0,0.7); color: white; margin-top: 50px;">
+        <p>&copy; 2026 Бал татым. Все права защищены.</p>
+        <p>Свяжитесь с нами: <a href="https://wa.me/771361427" style="color: #25D366;">WhatsApp</a> |
+           <a href="https://www.instagram.com/povar_akgul" style="color: #E4405F;">Instagram</a></p>
+        <p style="margin-top: 15px; font-size: 14px; color: #ccc;">
+            Заказы принимаются ежедневно с 9:00 до 21:00<br>
+            Доставка по Бишкеку и пригороду
+        </p>
+    </footer>
+
+    <!-- Корзина JavaScript -->
+    <script>
+        let cart = [];
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCart();
+            updateCartDisplay();
+            
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const name = this.getAttribute('data-name');
+                    const price = parseInt(this.getAttribute('data-price')) || 0;
+                    addToCart(name, price);
+                });
+            });
+        });
+        
+        function addToCart(name, price) {
+            let item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity += 1;
+            } else {
+                cart.push({ name: name, price: price, quantity: 1 });
+            }
+            saveCart();
+            updateCartDisplay();
+            showNotification(name + ' добавлен в корзину');
+        }
+        
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        function changeQuantity(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) {
+                removeFromCart(index);
+                return;
+            }
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+        
+        function loadCart() {
+            const savedCart = localStorage.getItem('cart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+            }
+        }
+        
+        function updateCartDisplay() {
+            const cartCount = document.getElementById('cart-count');
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+        }
+        
+        function showCart() {
+            const modal = document.getElementById('cart-modal');
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p>Корзина пуста</p>';
+                cartTotal.textContent = '0';
+            } else {
+                let total = 0;
+                cart.forEach((item, index) => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = 'cart-item';
+                    itemDiv.innerHTML = `
+                        <div class="cart-item-info">
+                            <span class="cart-item-name">${item.name}</span>
+                            <span class="cart-item-price">${item.price} сом × ${item.quantity}</span>
+                        </div>
+                        <div class="cart-item-controls">
+                            <button onclick="changeQuantity(${index}, -1)">-</button>
+                            <span>${item.quantity}</span>
+                            <button onclick="changeQuantity(${index}, 1)">+</button>
+                            <button onclick="removeFromCart(${index})" class="remove-btn">Удалить</button>
+                        </div>
+                    `;
+                    cartItems.appendChild(itemDiv);
+                });
+                cartTotal.textContent = total;
+            }
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function hideCart() {
+            const modal = document.getElementById('cart-modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        window.onclick = function(event) {
+            const modal = document.getElementById('cart-modal');
+            if (event.target === modal) {
+                hideCart();
+            }
+        }
+        
+        function placeOrder() {
+            if (cart.length === 0) {
+                alert('Корзина пуста!');
+                return;
+            }
+            
+            let message = 'Привет! Хочу заказать:\n\n';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                message += `${item.name} - ${item.quantity} шт. (${itemTotal} сом)\n`;
+            });
+            
+            message += `\nИтого: ${total} сом`;
+            const whatsappUrl = `https://wa.me/771361427?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            cart = [];
+            saveCart();
+            updateCartDisplay();
+            hideCart();
+        }
+        
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

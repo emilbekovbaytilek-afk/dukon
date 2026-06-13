@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Цены на выпечку и десерты от Бал татым. Посмотрите прайс-лист на пироги, пончики, капкейки и другие сладости.">
+    <meta name="keywords" content="цены, выпечка, пироги, пончики, капкейки, десерты">
+    <title>Цены - Бал татым</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">бал татым</h1>
+        <a href="index.html">главное</a>
+        <a href="about.html">о нас</a>
+        <a href="prices.html">цены</a>
+        <a href="portfolio.html">портфолио</a>
+        <a href="offers.html">спецпредложения</a>
+        <a href="contacts.html">контакты</a>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+
+    <div class="pricing-grid">
+        <div class="card7">
+            <img class="sw" src="./WhatsApp Image 2026-04-25 at 11.08.35.jpeg" alt="">
+            <h3 class="wi">Красная роза</h3>
+            <p class="ld">Цена: 1 штук 20 сом</p>
+            <button class="ku add-to-cart" data-name="Красная роза" data-price="20">Добавить в корзину</button>
+        </div>
+
+        <div class="card8">
+        <img class="c" src="./WhatsApp Image 2026-04-25 at 11.08.36.jpeg" alt="">
+        <h3 class="clas">пирамида нан</h3>
+        <p class="ld">Цена: 550 сом</p>
+        <button class="ku add-to-cart" data-name="Пирамида нан" data-price="550">Добавить в корзину</button>
+    </div>
+
+    <div class="card9">
+        <img class="dd" src="./WhatsApp Image 2026-04-25 at 11.08.35 (1).jpeg" alt="">
+        <h3 class="jm">пончик</h3>
+        <p class="ld">Цена: 1 штук 35 сом</p>
+        <button class="ku add-to-cart" data-name="Пончик" data-price="35">Добавить в корзину</button>
+    </div>
+
+    <div class="card10">
+        <img class="ds" src="./WhatsApp Image 2026-04-25 at 11.08.36 (1).jpeg" alt="">
+        <h3 class="jn">капкейт</h3>
+        <p class="ld">Цена: 1 штук 40 сом</p>
+        <button class="ku add-to-cart" data-name="Капкейт" data-price="40">Добавить в корзину</button>
+    </div>
+    
+    <div class="card11">
+        <img class="eo" src="./WhatsApp Image 2026-04-25 at 11.08.35 (2).jpeg" alt="">
+        <h3 class="bk">булочка</h3>
+        <p class="sp">Цена: 1 штук 15 сом</p>
+        <button class="ku add-to-cart" data-name="Булочка" data-price="15">Добавить в корзину</button>
+    </div>
+
+    <div class="card12">
+        <img class="sew" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHA7iIT6p2Zar32Onj4DiEoVLKGHuAEXhpYQ&s" alt="">
+        <h3 class="h7">муравейник</h3>
+        <p class="ld">Цена: 1 штук 40 сом</p>
+        <button class="ku add-to-cart" data-name="Муравейник" data-price="40">Добавить в корзину</button>
+    </div>
+    </div>
+
+    <!-- Корзина -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="cart-close" onclick="hideCart()">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> сом</strong>
+            </div>
+            <button class="order-btn" onclick="placeOrder()">Заказать</button>
+        </div>
+    </div>
+
+    <section style="background: rgba(255,255,255,0.95); padding: 25px; margin: 25px 0; border-radius: 8px;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h3 style="color: #15607a; margin-bottom: 15px; text-align: center;">Информация для заказов</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: left;">
+                <div>
+                    <h4 style="color: #333; margin-bottom: 8px;">Доставка</h4>
+                    <p style="margin: 5px 0; font-size: 14px;">Бесплатная доставка при заказе от 1000 сом</p>
+                    <p style="margin: 5px 0; font-size: 14px;">В пределах города - 150 сом</p>
+                </div>
+                <div>
+                    <h4 style="color: #333; margin-bottom: 8px;">Оплата</h4>
+                    <p style="margin: 5px 0; font-size: 14px;">Наличными при получении</p>
+                    <p style="margin: 5px 0; font-size: 14px;">Переводом на карту</p>
+                </div>
+                <div>
+                    <h4 style="color: #333; margin-bottom: 8px;">Время работы</h4>
+                    <p style="margin: 5px 0; font-size: 14px;">Пн-Вс: 9:00 - 21:00</p>
+                    <p style="margin: 5px 0; font-size: 14px;">Заказы принимаем круглосуточно</p>
+                </div>
+                <div>
+                    <h4 style="color: #333; margin-bottom: 8px;">Условия</h4>
+                    <p style="margin: 5px 0; font-size: 14px;">Минимальный заказ - 300 сом</p>
+                    <p style="margin: 5px 0; font-size: 14px;">Предварительный заказ за 2 часа</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; background: rgba(0,0,0,0.7); color: white; margin-top: 50px;">
+        <p>&copy; 2026 Бал татым. Все права защищены.</p>
+        <p>Свяжитесь с нами: <a href="https://wa.me/771361427" style="color: #25D366;">WhatsApp</a> |
+           <a href="https://www.instagram.com/povar_akgul" style="color: #E4405F;">Instagram</a></p>
+        <p style="margin-top: 15px; font-size: 14px; color: #ccc;">
+            Заказы принимаются ежедневно с 9:00 до 21:00<br>
+            Доставка по Бишкеку и пригороду
+        </p>
+    </footer>
+
+    <!-- Корзина JavaScript -->
+    <script>
+        // Простая корзина для сайта
+        let cart = [];
+        
+        // Загружаем корзину из localStorage при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCart();
+            updateCartDisplay();
+            
+            // Добавляем обработчики для кнопок "Добавить в корзину"
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const name = this.getAttribute('data-name');
+                    const price = parseInt(this.getAttribute('data-price')) || 0;
+                    addToCart(name, price);
+                });
+            });
+        });
+        
+        // Функция добавления товара в корзину
+        function addToCart(name, price) {
+            let item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity += 1;
+            } else {
+                cart.push({ name: name, price: price, quantity: 1 });
+            }
+            saveCart();
+            updateCartDisplay();
+            showNotification(name + ' добавлен в корзину');
+        }
+        
+        // Функция удаления товара из корзины
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        // Функция изменения количества
+        function changeQuantity(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) {
+                removeFromCart(index);
+                return;
+            }
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        // Сохранение корзины в localStorage
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+        
+        // Загрузка корзины из localStorage
+        function loadCart() {
+            const savedCart = localStorage.getItem('cart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+            }
+        }
+        
+        // Обновление отображения корзины
+        function updateCartDisplay() {
+            const cartCount = document.getElementById('cart-count');
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+        }
+        
+        // Показать корзину
+        function showCart() {
+            const modal = document.getElementById('cart-modal');
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p>Корзина пуста</p>';
+                cartTotal.textContent = '0';
+            } else {
+                let total = 0;
+                cart.forEach((item, index) => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = 'cart-item';
+                    itemDiv.innerHTML = `
+                        <div class="cart-item-info">
+                            <span class="cart-item-name">${item.name}</span>
+                            <span class="cart-item-price">${item.price} сом × ${item.quantity}</span>
+                        </div>
+                        <div class="cart-item-controls">
+                            <button onclick="changeQuantity(${index}, -1)">-</button>
+                            <span>${item.quantity}</span>
+                            <button onclick="changeQuantity(${index}, 1)">+</button>
+                            <button onclick="removeFromCart(${index})" class="remove-btn">Удалить</button>
+                        </div>
+                    `;
+                    cartItems.appendChild(itemDiv);
+                });
+                cartTotal.textContent = total;
+            }
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // Скрыть корзину
+        function hideCart() {
+            const modal = document.getElementById('cart-modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Обработка клика вне модального окна
+        window.onclick = function(event) {
+            const modal = document.getElementById('cart-modal');
+            if (event.target === modal) {
+                hideCart();
+            }
+        }
+        
+        // Оформить заказ
+        function placeOrder() {
+            if (cart.length === 0) {
+                alert('Корзина пуста!');
+                return;
+            }
+            
+            let message = 'Привет! Хочу заказать:\n\n';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                message += `${item.name} - ${item.quantity} шт. (${itemTotal} сом)\n`;
+            });
+            
+            message += `\nИтого: ${total} сом`;
+            const whatsappUrl = `https://wa.me/771361427?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            cart = [];
+            saveCart();
+            updateCartDisplay();
+            hideCart();
+        }
+        
+        // Простое уведомление
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

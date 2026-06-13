@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренеры - Pulse Academy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Pulse Academy</h1>
+        <a href="./index.html">главная</a>
+        <a href="./programmy.html">программы</a>
+        <a href="./ceny.html">цены</a>
+        <a href="./trenery.html">тренеры</a>
+        <button class="btn">записаться</button>
+    </header>
+
+    <div class="signup-modal" id="signupModal" aria-hidden="true">
+        <div class="signup-card">
+            <button type="button" class="signup-close" aria-label="Закрыть">×</button>
+            <h2>Записаться</h2>
+            <p>Оставь имя и телефон, мы быстро ответим и подтвердим время.</p>
+            <form id="signupForm">
+                <label>Имя
+                    <input type="text" name="name" required placeholder="Алексей">
+                </label>
+                <label>Телефон
+                    <input type="tel" name="phone" required placeholder="+7 999 123 45 67">
+                </label>
+                <button type="submit">Отправить</button>
+                <div class="signup-result" id="signupResult"></div>
+            </form>
+        </div>
+    </div>
+
+    <div class="page-header">
+        <h1>Наши тренеры</h1>
+        <p>Профессионалы, которые помогают достигать целей безопасно и аккуратно.</p>
+    </div>
+
+    <div class="trainers-container">
+        <div class="trainer-card">
+            <img class="trainer-photo" src="https://avatars.mds.yandex.net/i?id=07722fcc0d5cc37296bdf3994502d7f522232818-11959565-images-thumbs&n=13" alt="Алексей тренер">
+            <h2>Алексей</h2>
+            <p>Эксперт по силовым тренировкам с опытом работы 8 лет.</p>
+        </div>
+        <div class="trainer-card">
+            <img class="trainer-photo" src="https://photobooth.cdn.sports.ru/preset/wysiwyg/d/17/89874d63e4fb09da33f3d6c56016c.jpeg" alt="иван золо тренер">
+            <h2>Марина</h2>
+            <p>Специалист по кардио и восстановлению после травм.</p>
+        </div>
+        <div class="trainer-card">
+            <img class="trainer-photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6LwA3NSNpPbvXqmF5-ykQB0tNf2KmT2EKyw&s" alt="Никита тренер">
+            <h2>Никита</h2>
+            <p>Персональный тренер для подготовки к соревнованиям.</p>
+        </div>
+        <div class="trainer-card">
+            <img class="trainer-photo" src="https://img.freepik.com/free-photo/sports-blonde-woman-sportswear-training-gym_1157-31204.jpg?semt=ais_hybrid&w=740&q=80" alt="инаят тренер">
+            <h2>София</h2>
+            <p>Тренер по функциональному тренингу и силовой выносливости.</p>
+        </div>
+        <div class="trainer-card">
+            <img class="trainer-photo" src="https://i.pinimg.com/736x/06/bf/28/06bf28e22dbebcddfb797877082d1fbd.jpg" alt="девид лейд тренер">
+            <h2>Игорь</h2>
+            <p>Специалист по метаболическим тренировкам и правильной технике.</p>
+        </div>
+    </div>
+
+    <script src="./signup.js" defer></script>
+</body>
+</html>

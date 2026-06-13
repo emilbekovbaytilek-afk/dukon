@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контакты Бал татым. Напишите нам или позвоните. Мы ответим на ваши вопросы о заказах и услугах.">
+    <meta name="keywords" content="контакты, связь, телефон, email, адрес">
+    <title>Контакты - Бал татым</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .contact-section {
+            background: rgba(255,255,255,0.95);
+            padding: 40px;
+            margin: 30px auto;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-info h3 {
+            color: #15607a;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .contact-info p {
+            color: #666;
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        
+        .contact-info a {
+            color: #15607a;
+            text-decoration: none;
+            margin: 0;
+            display: inline;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .contact-icon {
+            font-size: 24px;
+            color: #15607a;
+            margin-right: 10px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: bold;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #15607a;
+            box-shadow: 0 0 5px rgba(21, 96, 122, 0.3);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        .submit-btn {
+            background: #28a745;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .submit-btn:hover {
+            background: #218838;
+        }
+        
+        .success-message {
+            color: #28a745;
+            margin-bottom: 20px;
+            padding: 12px;
+            background: #f0f9f4;
+            border-radius: 5px;
+            display: none;
+        }
+        
+        .error-message {
+            color: #dc3545;
+            margin-bottom: 20px;
+            padding: 12px;
+            background: #f8f5f7;
+            border-radius: 5px;
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .contact-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">бал татым</h1>
+        <a href="index.html">главное</a>
+        <a href="about.html">о нас</a>
+        <a href="prices.html">цены</a>
+        <a href="portfolio.html">портфолио</a>
+        <a href="offers.html">спецпредложения</a>
+        <a href="contacts.html">контакты</a>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+
+    <main>
+        <div class="contact-section">
+            <h2 style="text-align: center; color: #15607a; margin-bottom: 30px;">Свяжитесь с нами</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3><i class="fas fa-phone contact-icon"></i>Телефон</h3>
+                    <p><a href="tel:+996771361427">+996 (77) 136-14-27</a></p>
+                    
+                    <h3><i class="fas fa-clock contact-icon"></i>Время работы</h3>
+                    <p>Пн-Вс: 09:00 - 21:00</p>
+                    <p style="font-size: 13px; color: #999;">Заказы принимаем круглосуточно</p>
+                    
+                    <h3><i class="fas fa-map-marker-alt contact-icon"></i>Локация</h3>
+                    <p>Бишкек, Кыргызстан</p>
+                    <p style="font-size: 13px; color: #999;">Доставка по городу и пригороду</p>
+                    
+                    <h3><i class="fas fa-envelope contact-icon"></i>Социальные сети</h3>
+                    <p>
+                        <a href="https://www.instagram.com/povar_akgul" target="_blank">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                    </p>
+                    <p>
+                        <a href="https://wa.me/771361427" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 style="color: #15607a; margin-bottom: 20px;">Форма обратной связи</h3>
+                    <div class="success-message" id="successMessage">
+                        ✓ Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.
+                    </div>
+                    <div class="error-message" id="errorMessage">
+                        ✗ Ошибка! Пожалуйста, заполните все поля корректно.
+                    </div>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+996 (XX) XXX-XX-XX" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="ваша@почта.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="eventType">Тип события</label>
+                            <select id="eventType" name="eventType" style="width: 100%; padding: 12px; border: 2px solid #e0e0e0; border-radius: 5px; font-size: 14px;">
+                                <option value="">Выберите...</option>
+                                <option value="свадьба">Свадьба</option>
+                                <option value="день_рождения">День рождения</option>
+                                <option value="корпоратив">Корпоративное событие</option>
+                                <option value="юбилей">Юбилей</option>
+                                <option value="другое">Другое мероприятие</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" placeholder="Расскажите о вашем заказе..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <section style="background: rgba(240,248,255,0.9); padding: 30px; margin: 30px 0; border-radius: 10px; text-align: center;">
+            <h3 style="color: #15607a; margin-bottom: 20px;">Часто задаваемые вопросы</h3>
+            <div style="max-width: 600px; margin: 0 auto; text-align: left;">
+                <div style="margin-bottom: 20px; padding: 15px; background: white; border-radius: 5px;">
+                    <p style="font-weight: bold; color: #333; margin-bottom: 8px;">📞 Как я могу связаться с вами?</p>
+                    <p style="margin: 0; color: #666; font-size: 14px;">Вы можете позвонить нам, написать в WhatsApp, отправить форму обратной связи или найти нас в Instagram.</p>
+                </div>
+                
+                <div style="margin-bottom: 20px; padding: 15px; background: white; border-radius: 5px;">
+                    <p style="font-weight: bold; color: #333; margin-bottom: 8px;">⏱️ Как быстро вы обрабатываете заказы?</p>
+                    <p style="margin: 0; color: #666; font-size: 14px;">Обычно мы подтверждаем заказ в течение 1-2 часов. Доставка занимает 30-60 минут в пределах города.</p>
+                </div>
+                
+                <div style="margin-bottom: 20px; padding: 15px; background: white; border-radius: 5px;">
+                    <p style="font-weight: bold; color: #333; margin-bottom: 8px;">💰 Какие способы оплаты вы принимаете?</p>
+                    <p style="margin: 0; color: #666; font-size: 14px;">Наличный расчёт при доставке или перевод на карту. Все способы доступны.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Корзина -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="cart-close" onclick="hideCart()">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Итого: <span id="cart-total">0</span> сом</strong>
+            </div>
+            <button class="order-btn" onclick="placeOrder()">Заказать</button>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background: rgba(0,0,0,0.7); color: white; margin-top: 50px;">
+        <p>&copy; 2026 Бал татым. Все права защищены.</p>
+        <p>Свяжитесь с нами: <a href="https://wa.me/771361427" style="color: #25D366;">WhatsApp</a> |
+           <a href="https://www.instagram.com/povar_akgul" style="color: #E4405F;">Instagram</a></p>
+        <p style="margin-top: 15px; font-size: 14px; color: #ccc;">
+            Заказы принимаются ежедневно с 9:00 до 21:00<br>
+            Доставка по Бишкеку и пригороду
+        </p>
+    </footer>
+
+    <!-- Корзина JavaScript -->
+    <script>
+        let cart = [];
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCart();
+            updateCartDisplay();
+            
+            // Форма обратной связи
+            document.getElementById('contactForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const name = document.getElementById('name').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const eventType = document.getElementById('eventType').value;
+                const message = document.getElementById('message').value.trim();
+                
+                if (!name || !phone || !message) {
+                    showError('Пожалуйста, заполните все обязательные поля');
+                    return;
+                }
+                
+                // Отправляем в WhatsApp
+                let whatsappMessage = `Имя: ${name}\nТелефон: ${phone}`;
+                if (email) whatsappMessage += `\nEmail: ${email}`;
+                if (eventType) whatsappMessage += `\nТип события: ${eventType}`;
+                whatsappMessage += `\nСообщение: ${message}`;
+                
+                const whatsappUrl = `https://wa.me/771361427?text=${encodeURIComponent(whatsappMessage)}`;
+                window.open(whatsappUrl, '_blank');
+                
+                // Показываем успешное сообщение
+                showSuccess();
+                
+                // Очищаем форму
+                this.reset();
+            });
+        });
+        
+        function showSuccess() {
+            const successMsg = document.getElementById('successMessage');
+            const errorMsg = document.getElementById('errorMessage');
+            errorMsg.style.display = 'none';
+            successMsg.style.display = 'block';
+            
+            setTimeout(() => {
+                successMsg.style.display = 'none';
+            }, 5000);
+        }
+        
+        function showError(msg) {
+            const errorMsg = document.getElementById('errorMessage');
+            const successMsg = document.getElementById('successMessage');
+            errorMsg.textContent = '✗ ' + msg;
+            errorMsg.style.display = 'block';
+            successMsg.style.display = 'none';
+            
+            setTimeout(() => {
+                errorMsg.style.display = 'none';
+            }, 5000);
+        }
+        
+        function addToCart(name, price) {
+            let item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity += 1;
+            } else {
+                cart.push({ name: name, price: price, quantity: 1 });
+            }
+            saveCart();
+            updateCartDisplay();
+            showNotification(name + ' добавлен в корзину');
+        }
+        
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        function changeQuantity(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) {
+                removeFromCart(index);
+                return;
+            }
+            saveCart();
+            updateCartDisplay();
+        }
+        
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+        
+        function loadCart() {
+            const savedCart = localStorage.getItem('cart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+            }
+        }
+        
+        function updateCartDisplay() {
+            const cartCount = document.getElementById('cart-count');
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+        }
+        
+        function showCart() {
+            const modal = document.getElementById('cart-modal');
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p>Корзина пуста</p>';
+                cartTotal.textContent = '0';
+            } else {
+                let total = 0;
+                cart.forEach((item, index) => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = 'cart-item';
+                    itemDiv.innerHTML = `
+                        <div class="cart-item-info">
+                            <span class="cart-item-name">${item.name}</span>
+                            <span class="cart-item-price">${item.price} сом × ${item.quantity}</span>
+                        </div>
+                        <div class="cart-item-controls">
+                            <button onclick="changeQuantity(${index}, -1)">-</button>
+                            <span>${item.quantity}</span>
+                            <button onclick="changeQuantity(${index}, 1)">+</button>
+                            <button onclick="removeFromCart(${index})" class="remove-btn">Удалить</button>
+                        </div>
+                    `;
+                    cartItems.appendChild(itemDiv);
+                });
+                cartTotal.textContent = total;
+            }
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function hideCart() {
+            const modal = document.getElementById('cart-modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        window.onclick = function(event) {
+            const modal = document.getElementById('cart-modal');
+            if (event.target === modal) {
+                hideCart();
+            }
+        }
+        
+        function placeOrder() {
+            if (cart.length === 0) {
+                alert('Корзина пуста!');
+                return;
+            }
+            
+            let message = 'Привет! Хочу заказать:\n\n';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                message += `${item.name} - ${item.quantity} шт. (${itemTotal} сом)\n`;
+            });
+            
+            message += `\nИтого: ${total} сом`;
+            const whatsappUrl = `https://wa.me/771361427?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            cart = [];
+            saveCart();
+            updateCartDisplay();
+            hideCart();
+        }
+        
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

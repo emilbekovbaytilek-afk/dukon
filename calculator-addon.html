@@ -1,0 +1,97 @@
+<!-- Добавить в конец </main> на index.html перед закрытием main -->
+
+<!-- Модальное окно для быстрого калькулятора -->
+<div id="calc-modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); padding-top: 50px;">
+    <div style="background-color: white; margin: auto; padding: 20px; border: 1px solid #888; border-radius: 10px; max-width: 400px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
+        <span onclick="closeCalcModal()" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+        <h2 style="color: #15607a; margin-bottom: 20px;">💰 Калькулятор доставки</h2>
+        
+        <div style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold;">Стоимость заказа (сом):</label>
+            <input type="number" id="order-amount" value="1000" min="0" style="width: 100%; padding: 10px; border: 2px solid #e0e0e0; border-radius: 5px; box-sizing: border-box;">
+        </div>
+        
+        <div style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold;">Выберите район:</label>
+            <select id="delivery-zone" style="width: 100%; padding: 10px; border: 2px solid #e0e0e0; border-radius: 5px; box-sizing: border-box;">
+                <option value="center">Центр города - 0 сом (бесплатно)</option>
+                <option value="north">Север - 100 сом</option>
+                <option value="south">Юг - 150 сом</option>
+                <option value="west">Запад - 150 сом</option>
+                <option value="east">Восток - 150 сом</option>
+                <option value="outskirts">Пригород - 200 сом</option>
+            </select>
+        </div>
+        
+        <div style="background: #f0f9f4; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+            <p style="margin: 0 0 10px 0; font-size: 14px; color: #666;">Стоимость доставки:</p>
+            <p style="margin: 0; font-size: 24px; font-weight: bold; color: #28a745;" id="delivery-cost">0 сом</p>
+            <p style="margin: 10px 0 0 0; font-size: 14px; color: #666;">ИТОГО с доставкой:</p>
+            <p style="margin: 0; font-size: 28px; font-weight: bold; color: #15607a;" id="total-cost">1000 сом</p>
+        </div>
+        
+        <button onclick="orderWithCalc()" style="width: 100%; background: linear-gradient(135deg, #28a745, #20c997); color: white; padding: 12px; border: none; border-radius: 5px; font-weight: bold; font-size: 16px; cursor: pointer;">Заказать со скидкой 5%</button>
+    </div>
+</div>
+
+<script>
+    // Калькулятор доставки
+    document.getElementById('order-amount').addEventListener('change', calculateDelivery);
+    document.getElementById('delivery-zone').addEventListener('change', calculateDelivery);
+    
+    function calculateDelivery() {
+        const amount = parseInt(document.getElementById('order-amount').value) || 0;
+        const zone = document.getElementById('delivery-zone').value;
+        
+        let deliveryCost = 0;
+        switch(zone) {
+            case 'center': deliveryCost = 0; break;
+            case 'north': deliveryCost = 100; break;
+            case 'south': deliveryCost = 150; break;
+            case 'west': deliveryCost = 150; break;
+            case 'east': deliveryCost = 150; break;
+            case 'outskirts': deliveryCost = 200; break;
+        }
+        
+        // Бесплатная доставка от 1500
+        if (amount >= 1500) deliveryCost = 0;
+        
+        const total = amount + deliveryCost;
+        document.getElementById('delivery-cost').textContent = deliveryCost + ' сом';
+        document.getElementById('total-cost').textContent = total + ' сом';
+    }
+    
+    function openCalcModal() {
+        document.getElementById('calc-modal').style.display = 'block';
+        calculateDelivery();
+    }
+    
+    function closeCalcModal() {
+        document.getElementById('calc-modal').style.display = 'none';
+    }
+    
+    function orderWithCalc() {
+        const amount = parseInt(document.getElementById('order-amount').value) || 0;
+        const discountedAmount = Math.floor(amount * 0.95);
+        const message = `Привет! Я хочу заказать товары на сумму ${amount} сом. С вашей скидкой 5% это будет ${discountedAmount} сом.`;
+        const whatsappUrl = `https://wa.me/771361427?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank');
+        closeCalcModal();
+    }
+    
+    window.onclick = function(event) {
+        const modal = document.getElementById('calc-modal');
+        if (event.target === modal) {
+            closeCalcModal();
+        }
+    }
+</script>
+
+<!-- Добавить кнопку в главную страницу после FAQ раздела -->
+<section style="background: linear-gradient(135deg, rgba(21, 96, 122, 0.1) 0%, rgba(40, 167, 69, 0.1) 100%); padding: 30px; margin: 30px 0; border-radius: 10px; text-align: center; border: 2px solid #15607a;">
+    <h3 style="color: #15607a; margin-bottom: 15px; font-size: 24px;">🎯 Рассчитайте доставку</h3>
+    <p style="color: #666; margin-bottom: 20px;">Узнайте точную стоимость доставки вашего заказа по всему городу</p>
+    <button onclick="openCalcModal()" style="background: linear-gradient(135deg, #15607a, #28a745); color: white; padding: 12px 30px; border: none; border-radius: 5px; font-weight: bold; font-size: 16px; cursor: pointer; transition: all 0.3s ease;">
+        Открыть калькулятор
+    </button>
+</section>
