@@ -55,6 +55,28 @@ function initCartModal() {
   });
 }
 
+function initSearch() {
+  const searchInput = document.getElementById('product-search');
+  const cards = document.querySelectorAll('.product-grid .card, .product-grid .card2, .product-grid .card3, .product-grid .card4');
+
+  if (!searchInput || cards.length === 0) {
+    return;
+  }
+
+  const filterCards = () => {
+    const query = searchInput.value.trim().toLowerCase();
+
+    cards.forEach(card => {
+      const title = card.querySelector('h3')?.textContent.toLowerCase() || '';
+      const description = card.querySelector('p')?.textContent.toLowerCase() || '';
+      const matches = title.includes(query) || description.includes(query);
+      card.style.display = query === '' || matches ? 'flex' : 'none';
+    });
+  };
+
+  searchInput.addEventListener('input', filterCards);
+}
+
 function initSwiper() {
   if (typeof Swiper === 'undefined') {
     return;
@@ -235,4 +257,161 @@ document.addEventListener('DOMContentLoaded', () => {
   initCartModal();
   initTheme();
   initSwiper();
+  initSearch();
+  initModernFeatures();
 });
+
+function initModernFeatures() {
+  initVoiceSearch();
+  initRecommendations();
+  initChat();
+  initNotifications();
+  updateQrCode();
+}
+
+function initVoiceSearch() {
+  const voiceButton = document.getElementById('voice-search-btn');
+  const searchInput = document.getElementById('product-search');
+
+  if (!voiceButton || !searchInput || !window.SpeechRecognition && !window.webkitSpeechRecognition) {
+    return;
+  }
+
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const recognition = new SpeechRecognition();
+  recognition.lang = 'ru-RU';
+  recognition.interimResults = false;
+  recognition.maxAlternatives = 1;
+
+  voiceButton.addEventListener('click', () => {
+    recognition.start();
+  });
+
+  recognition.addEventListener('result', event => {
+    const transcript = event.results[0][0].transcript;
+    searchInput.value = transcript;
+    searchInput.dispatchEvent(new Event('input'));
+  });
+
+  recognition.addEventListener('error', () => {
+    showNotification('Голосовой поиск недоступен в этом браузере.');
+  });
+}
+
+function initRecommendations() {
+  const recommendBtn = document.getElementById('recommend-btn');
+  const output = document.getElementById('recommendation-output');
+  const products = [
+    'Борсок — классика с мягким вкусом',
+    'Напитки — освежающий выбор для жаркого дня',
+    'Клубничный пирог — сладкая свежесть',
+    'Шоколадный пироженный — для настоящих сладкоежек'
+  ];
+
+  if (!recommendBtn || !output) {
+    return;
+  }
+
+  recommendBtn.addEventListener('click', () => {
+    const random = products[Math.floor(Math.random() * products.length)];
+    output.textContent = random;
+    showNotification('AI-помощник выбрал для вас');
+  });
+}
+
+function initChat() {
+  const openBtn = document.getElementById('open-chat-btn');
+  const closeBtn = document.getElementById('close-chat-btn');
+  const chatWidget = document.getElementById('chat-widget');
+  const chatForm = document.getElementById('chat-form');
+  const chatInput = document.getElementById('chat-input');
+  const chatMessages = document.getElementById('chat-messages');
+
+  if (!openBtn || !closeBtn || !chatWidget || !chatForm || !chatInput || !chatMessages) {
+    return;
+  }
+
+  const sendBotMessage = text => {
+    const message = document.createElement('div');
+    message.className = 'chat-message bot';
+    message.textContent = text;
+    chatMessages.appendChild(message);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  };
+
+  const sendUserMessage = text => {
+    const message = document.createElement('div');
+    message.className = 'chat-message user';
+    message.textContent = text;
+    chatMessages.appendChild(message);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  };
+
+  openBtn.addEventListener('click', () => {
+    chatWidget.setAttribute('aria-hidden', 'false');
+    chatInput.focus();
+  });
+
+  closeBtn.addEventListener('click', () => {
+    chatWidget.setAttribute('aria-hidden', 'true');
+  });
+
+  chatForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const text = chatInput.value.trim();
+    if (!text) {
+      return;
+    }
+    sendUserMessage(text);
+    chatInput.value = '';
+    const lower = text.toLowerCase();
+    if (lower.includes('привет') || lower.includes('здравствуйте')) {
+      sendBotMessage('Привет! Чем могу помочь?');
+    } else if (lower.includes('торт') || lower.includes('выпечка')) {
+      sendBotMessage('Я рекомендую попробовать борсок и клубничный пирог. Хотите оформить заказ?');
+    } else if (lower.includes('цена')) {
+      sendBotMessage('Цена указана на странице цен. Нажмите «цены» в навигации.');
+    } else {
+      sendBotMessage('Спасибо за сообщение! Наш менеджер ответит как можно быстрее.');
+    }
+  });
+}
+
+function initNotifications() {
+  const notifyBtn = document.getElementById('notify-permission-btn');
+  const readyBtn = document.getElementById('notify-ready-btn');
+
+  if (!notifyBtn || !readyBtn || !('Notification' in window)) {
+    return;
+  }
+
+  notifyBtn.addEventListener('click', () => {
+    Notification.requestPermission().then(permission => {
+      if (permission === 'granted') {
+        showNotification('Уведомления включены');
+      } else {
+        showNotification('Уведомления не разрешены');
+      }
+    });
+  });
+
+  readyBtn.addEventListener('click', () => {
+    if (Notification.permission === 'granted') {
+      new Notification('Заказ готов', {
+        body: 'Ваш заказ готовится. Мы скоро сообщим, когда его можно будет забрать.',
+      });
+    } else {
+      showNotification('Сначала разрешите уведомления');
+    }
+  });
+}
+
+function updateQrCode() {
+  const qrImage = document.getElementById('order-qr');
+  if (!qrImage) {
+    return;
+  }
+
+  const text = encodeURIComponent('Заказать Бал татым: https://wa.me/771361427');
+  qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${text}`;
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Промокоды и акции от Бал татым. Получите скидку на любимые десерты и торты.">
+    <meta name="keywords" content="промокод, акция, скидка, десерты, выпечка">
+    <title>Промокоды - Бал татым</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .promo-page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px 60px;
+        }
+        .promo-header {
+            text-align: center;
+            color: #f8fbff;
+            margin-bottom: 30px;
+            text-shadow: 0 2px 18px rgba(0, 0, 0, 0.28);
+        }
+        .promo-header h2 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+        .promo-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.14));
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            box-shadow: 0 22px 60px rgba(15, 35, 80, 0.18);
+            padding: 26px;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+        .promo-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.22), transparent 25%),
+                        radial-gradient(circle at bottom right, rgba(107, 151, 255, 0.15), transparent 22%);
+            pointer-events: none;
+        }
+        .promo-card h3 {
+            margin-top: 0;
+            color: #0f1720;
+            font-size: 1.7rem;
+            margin-bottom: 14px;
+        }
+        .promo-card p {
+            color: #344054;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+        .promo-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #15607a, #28a745);
+            color: white;
+            padding: 10px 16px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-bottom: 16px;
+            letter-spacing: 0.02em;
+            box-shadow: 0 10px 24px rgba(21, 96, 122, 0.18);
+        }
+        .promo-code {
+            display: inline-block;
+            background: rgba(21, 96, 122, 0.08);
+            border: 1px dashed rgba(21, 96, 122, 0.4);
+            padding: 12px 18px;
+            border-radius: 14px;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            color: #102a43;
+        }
+        .promo-note {
+            margin-top: 16px;
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .offer-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 18px;
+            color: white;
+            background: linear-gradient(135deg, #15607a, #28a745);
+            border: none;
+            border-radius: 14px;
+            padding: 14px 20px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+        .offer-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(21, 96, 122, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">Бал татым</h1>
+        <a href="index.html">главное</a>
+        <a href="about.html">о нас</a>
+        <a href="prices.html">цены</a>
+        <a href="portfolio.html">портфолио</a>
+        <a href="offers.html">спецпредложения</a>
+        <a href="promo.html">промокоды</a>
+        <a href="contacts.html">контакты</a>
+        <a href="location.html">место</a>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+
+    <main class="promo-page">
+        <header class="promo-header">
+            <h2>Акции и промокоды</h2>
+            <p>Используйте скидки на любимые блюда и заказывайте ещё чаще.</p>
+        </header>
+
+        <div class="promo-grid">
+            <article class="promo-card">
+                <span class="promo-badge">Скидка 10%</span>
+                <h3>Промокод для новых клиентов</h3>
+                <p>Получите 10% скидку на первый заказ при оплате через WhatsApp.</p>
+                <div class="promo-code">FIRST10</div>
+                <p class="promo-note">Действует 7 дней с момента первого заказа.</p>
+                <a class="offer-button" href="https://wa.me/771361427" target="_blank"><i class="fab fa-whatsapp"></i>Заказать со скидкой</a>
+            </article>
+
+            <article class="promo-card">
+                <span class="promo-badge">Комбо</span>
+                <h3>Подарок к большим заказам</h3>
+                <p>Закажите от 1500 сом и получите бесплатный напиток или десерт на выбор.</p>
+                <div class="promo-code">GIFT1500</div>
+                <p class="promo-note">Уточняйте подарок при заказе через WhatsApp.</p>
+                <a class="offer-button" href="https://wa.me/771361427" target="_blank"><i class="fab fa-whatsapp"></i>Заказать комбо</a>
+            </article>
+
+            <article class="promo-card">
+                <span class="promo-badge">Праздничное</span>
+                <h3>Скидка на торты</h3>
+                <p>Сэкономьте 150 сом на праздничном торте при заказе за 3+ дня.</p>
+                <div class="promo-code">CAKE150</div>
+                <p class="promo-note">Акция действует для праздничных тортов и десертов.</p>
+                <a class="offer-button" href="https://wa.me/771361427" target="_blank"><i class="fab fa-whatsapp"></i>Заказать торт</a>
+            </article>
+        </div>
+    </main>
+</body>
+</html>

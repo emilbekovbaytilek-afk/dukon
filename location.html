@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Место нахождения Бал татым - Кара-Куль, Кыргызстан. Найдите нас по адресу улица Ленина 8.">
+    <meta name="keywords" content="Кара-Куль, Кыргызстан, адрес, Ленина 8, карта">
+    <title>Место нахождения - Бал татым</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .location-page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px 60px;
+        }
+        .location-header {
+            text-align: center;
+            color: #f8fbff;
+            margin-bottom: 30px;
+            text-shadow: 0 2px 18px rgba(0, 0, 0, 0.28);
+        }
+        .location-header h2 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .location-card {
+            background: linear-gradient(135deg, rgba(38, 110, 255, 0.16), rgba(139, 79, 255, 0.14), rgba(255, 255, 255, 0.2));
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 28px;
+            padding: 28px;
+            box-shadow: 0 22px 56px rgba(15, 35, 80, 0.18);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .location-card h3 {
+            margin-top: 0;
+            color: #ffffff;
+            font-size: 1.8rem;
+            text-shadow: 0 2px 16px rgba(0, 0, 0, 0.22);
+        }
+        .location-card p {
+            color: rgba(248, 251, 255, 0.9);
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 14px;
+        }
+        .map-frame {
+            width: 100%;
+            min-height: 500px;
+            border: none;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+        }
+        .location-actions {
+            margin-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        .location-actions a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.32);
+            color: #f8fbff;
+            text-decoration: none;
+            padding: 14px 20px;
+            border-radius: 14px;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+        .location-actions a:hover {
+            background: rgba(255,255,255,0.22);
+            transform: translateY(-2px);
+        }
+        @media (max-width: 680px) {
+            .location-card {
+                padding: 22px;
+            }
+            .location-header h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="du">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH-RfHATD0M0aXt72An6nv3qh-HAkUtqDVdw&s" alt="">
+        <h1 class="ha">Бал татым</h1>
+        <a href="index.html">главное</a>
+        <a href="about.html">о нас</a>
+        <a href="prices.html">цены</a>
+        <a href="portfolio.html">портфолио</a>
+        <a href="offers.html">спецпредложения</a>
+        <a href="promo.html">промокоды</a>
+        <a href="contacts.html">контакты</a>
+        <a href="location.html">место</a>
+        <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/povar_akgul" class="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+        <button id="theme-toggle" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #1f1f1f; margin-right: 18px;" title="Переключить тему">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+
+    <main class="location-page">
+        <header class="location-header">
+            <h2>Наше местоположение</h2>
+            <p>Кара-Куль, Кыргызстан — улица Ленина, дом 8.</p>
+        </header>
+
+        <section class="location-card">
+            <h3>Куда нас найти</h3>
+            <p>Мы находимся в самом центре Кара-Куля, недалеко от центральной площади и главных местных улиц.</p>
+            <p>Адрес: Кыргызстан, Кара-Куль, улица Ленина 8.</p>
+            <div class="location-actions">
+                <a href="https://wa.me/771361427" target="_blank"><i class="fab fa-whatsapp"></i>Написать в WhatsApp</a>
+                <a href="https://www.google.com/maps/search/Кара-Куль+ул.+Ленина+8" target="_blank"><i class="fas fa-map-marker-alt"></i>Открыть в Google Maps</a>
+            </div>
+        </section>
+
+        <iframe class="map-frame" src="https://www.google.com/maps?q=%D0%9A%D0%B0%D1%80%D0%B0-%D0%9A%D1%83%D0%BB%D1%8C+%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0+8+%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Карта местоположения Кара-Куль, улица Ленина 8"></iframe>
+    </main>
+</body>
+</html>

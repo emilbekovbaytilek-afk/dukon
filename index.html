@@ -48,7 +48,9 @@
             <a href="prices.html" aria-label="Перейти на страницу цен">цены</a>
             <a href="portfolio.html" aria-label="Перейти на страницу портфолио">портфолио</a>
             <a href="offers.html" aria-label="Перейти на спецпредложения">спецпредложения</a>
+            <a href="promo.html" aria-label="Перейти на страницу промокодов">промокоды</a>
             <a href="contacts.html" aria-label="Перейти на страницу контактов">контакты</a>
+            <a href="location.html" aria-label="Перейти на страницу с местом нахождения">место</a>
             <a href="#order-info" aria-label="Перейти к информации о заказе">как заказать</a>
         </nav>
         <a href="https://wa.me/771361427" class="whatsapp-link" target="_blank" aria-label="Связаться через WhatsApp"><i class="fab fa-whatsapp"></i></a>
@@ -63,8 +65,42 @@
     </div>
 
     <main id="main-content">
+      <section class="search-box">
+          <label for="product-search">Поиск товаров</label>
+          <div class="search-wrapper">
+              <input id="product-search" class="search-input" type="search" placeholder="Найти борсок, напитки, пирог..." aria-label="Поиск товаров">
+              <button id="voice-search-btn" class="voice-btn" type="button" aria-label="Голосовой поиск"><i class="fas fa-microphone"></i></button>
+          </div>
+      </section>
+
+      <section class="modern-panel" aria-label="Современные функции">
+          <div class="feature-card ai-card">
+              <h2>AI-помощник</h2>
+              <p>Нажмите, чтобы получить персональную рекомендацию по выпечке.</p>
+              <button id="recommend-btn" class="feature-btn">Рекомендовать</button>
+              <div id="recommendation-output" class="feature-note">Пока ничего не выбрано.</div>
+          </div>
+          <div class="feature-card qr-card">
+              <h2>QR-код для заказа</h2>
+              <p>Сканируйте код, чтобы открыть заказ в WhatsApp.</p>
+              <img id="order-qr" class="qr-image" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=%D0%91%D0%B0%D0%BB+%D1%82%D0%B0%D1%82%D1%8B%D0%BC" alt="QR код для заказа">
+              <div class="feature-note">QR будет обновляться при изменении корзины.</div>
+          </div>
+          <div class="feature-card notify-card">
+              <h2>Уведомления</h2>
+              <p>Разрешите уведомления и получите сигнал, когда заказ будет готов.</p>
+              <button id="notify-permission-btn" class="feature-btn">Включить уведомления</button>
+              <button id="notify-ready-btn" class="feature-btn secondary">Проверить готовность</button>
+          </div>
+          <div class="feature-card chat-card">
+              <h2>Чат поддержки</h2>
+              <p>Откройте чат и задайте вопрос прямо здесь.</p>
+              <button id="open-chat-btn" class="feature-btn">Открыть чат</button>
+          </div>
+      </section>
+
       <section class="product-grid">
-        <div class="card" style="background-color: dimgray;">
+        <div class="card">
             <img class="gf" src="https://media.ovkuse.ru/images/recipes/644c7fe1-a02f-4363-baea-f95de712f2fc/644c7fe1-a02f-4363-baea-f95de712f2fc_420_420.webp" alt="Шоколадный торт" loading="lazy">
             <h3 class="h3">Борсок</h3>
             <p class="p">вкусный борсок</p>
@@ -120,11 +156,21 @@
     </div>
   </div>
 
+  <!-- Chat виджет -->
+  <div id="chat-widget" class="chat-widget" aria-hidden="true">
+      <div class="chat-header">
+          <span>Чат поддержки</span>
+          <button id="close-chat-btn" aria-label="Закрыть чат"><i class="fas fa-times"></i></button>
+      </div>
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite"></div>
+      <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="Напишите сообщение..." aria-label="Сообщение в чат поддержку">
+          <button type="submit" class="feature-btn">Отправить</button>
+      </form>
+  </div>
+
   <!-- Swiper JS -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-
-  </script>
-
 
   <section style="background: rgba(255,255,255,0.9); padding: 30px; margin: 30px 0; border-radius: 10px; text-align: center;">
     <h2 style="color: #15607a; margin-bottom: 20px;">Свяжитесь с нами</h2>
